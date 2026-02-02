@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 18% 8%;
+    --foreground: 0 0% 98%;
+    --card: 220 18% 11%;
+    --card-foreground: 0 0% 98%;
+    --border: 220 14% 18%;
+    --accent: 220 14% 16%;
+    --accent-foreground: 0 0% 98%;
+    --muted: 220 14% 16%;
+    --muted-foreground: 220 10% 55%;
+    --solana-green: 160 100% 50%;
+    --solana-green-muted: 160 80% 35%;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .bg-background { background-color: hsl(var(--background)); }
+  .text-foreground { color: hsl(var(--foreground)); }
+  .bg-card { background-color: hsl(var(--card)); }
+  .text-card-foreground { color: hsl(var(--card-foreground)); }
+  .border-border { border-color: hsl(var(--border)); }
+  .bg-accent { background-color: hsl(var(--accent)); }
+  .text-accent-foreground { color: hsl(var(--accent-foreground)); }
+  .text-muted-foreground { color: hsl(var(--muted-foreground)); }
+  .text-solana { color: #00FFA3; }
+  .bg-solana { background-color: #00FFA3; }
+  .border-solana { border-color: #00FFA3; }
+}
